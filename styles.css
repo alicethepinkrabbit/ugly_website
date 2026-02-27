@@ -1,0 +1,263 @@
+body {
+background-color: #91ff00;
+color: #ff00cc;
+}
+
+h1 {
+    font-size: 20rem;
+}
+.stage {
+  position: fixed;
+  height: 100vh;
+}
+.btn {
+  position: absolute;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.b1 { position: fixed; border: 3px;
+  border-radius: 5px;
+  font-size: 20px; padding: 16px 16px;
+  background-color: rgb(255, 78, 78);
+  color: rgb(0, 0, 0); top: 80px; left: 40px; z-index: 3; }
+.b2 { position: fixed; border: none;
+  border-radius: 8px;
+  font-size: 16px; padding: 10px 20px;
+  background-color: rgb(60, 255, 0);
+  color: rgb(255, 0, 0); top: 150px; left: 100px; z-index: 2;   box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);}
+.b3 { position: fixed; border: none;
+  border-radius: 8px;
+  font-size: 16px; padding: 10px 16px;
+  background-color: black;
+  color: white; top: 220px; left: 160px; z-index: 1; }
+.b4 {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  padding: 100px 160px;
+ background-color: rgba(0, 0, 0, 0.5); /* 0.5 = 50% transparent */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 40px;
+}
+.b5 {
+  position: fixed;
+  bottom: 600px;
+  right: 500px;
+  z-index: 9999;
+  padding: 60px 190px;
+ background-color: rgba(68, 68, 68, 0.5); /* 0.5 = 50% transparent */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+.b6 {
+  position: fixed;
+  bottom: 500px;
+  right: 700px;
+  z-index: 9999;
+  padding: 100px 200px;
+ background-color: rgba(0, 0, 0, 0.5); /* 0.5 = 50% transparent */
+  color: rgb(0, 110, 255);
+  border: none;
+  border-radius: 20px;
+  font-size: 6px;
+}
+.b7 {
+  position: fixed;
+  bottom: 500px;
+  left: 100px;
+  z-index: 9999;
+  padding: 20px 34px;
+  background-color: rgb(255, 132, 235);
+  color: rgb(255, 211, 252);
+  border: none;
+  border-radius: 16px;
+  font-size: 26px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+.b8 {
+  position: fixed;
+  bottom: 200px;
+  right: 700px;
+  z-index: 9999;
+  padding: 60px 170px;
+  background-color: rgb(163, 38, 253, 0.5);
+  color: rgb(225, 0, 255);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.b9 {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  z-index: 9999;
+  padding: 3px 6px;
+  background-color: rgb(29, 244, 255);
+  color: rgb(49, 212, 249);
+  border: none;
+  border-radius: 2px;
+  font-size: 3px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+
+.b10 {
+  position: fixed;
+  top: 20px;
+  right: 60px;
+  z-index: 9999;
+  padding: 50px 10px;
+  background-color: rgb(57, 255, 80);
+  color: rgb(0, 81, 255);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.b11 {
+  position: fixed;
+  bottom: 300px;
+  right: 550px;
+  z-index: 9999;
+  padding: 20px 36px;
+  background-color: rgb(30, 201, 59);
+  color: rgb(255, 0, 0);
+  border: none;
+  border-radius: 8px;
+  font-size: 20px;
+}
+.b12 {
+  position: fixed;
+  bottom: 400px;
+  right: 70px;
+  z-index: 9999;
+  padding: 6px 1px;
+  background-color: rgb(163, 38, 253);
+  color: white;
+  border: none;
+  font-size: 100px;
+}
+.b13 {
+  position: fixed;
+  bottom: 500px;
+  right: 250px;
+  z-index: 9999;
+  padding: 13px 45px;
+  background-color: rgb(96, 45, 65);
+  color: rgb(96, 36, 36);
+  border: none;
+  border-radius: 30px;
+  font-size: 40px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+.b14 {
+  position: fixed;
+  bottom: 20px;
+  right: 700px;
+  z-index: 9999;
+  padding: 6px 17px;
+  background-color: rgb(255, 232, 132);
+  color: rgb(15, 15, 89);
+  border: 5px;
+  border-color: blue;
+  font-size: 50px;
+}
+.b15 {
+  position: fixed;
+  bottom: 300px;
+  right: 20px;
+  z-index: 9999;
+  padding: 6px 17px;
+  background-color: rgb(219, 255, 40);
+  color: rgb(255, 33, 33);
+  border: none;
+  border-radius: 2px;
+  font-size: 6px;
+}
+.b16 {
+  position: fixed;
+  bottom: 200px;
+  right: 0px;
+  z-index: 9999;
+  padding: 40px 70px;
+  background-color: rgb(0, 0, 0);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 10px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+.b17 {
+  position: fixed;
+  bottom: 600px;
+  right: 70px;
+  z-index: 9999;
+  padding: 60px 70px;
+  background-color: rgb(158, 158, 158);
+  color: rgb(103, 103, 103);
+  border: none;
+  border-radius: 8px;
+  font-size: 6px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+.b18 {
+  position: fixed;
+  bottom: 10px;
+  right: 900px;
+  z-index: 9999;
+  padding: 30px 50px;
+  background-color: rgb(253, 38, 38);
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 8px;
+  font-size: 10px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+.popup-container {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 999999; 
+  pointer-events: none;
+
+}
+.popup{
+  position: absolute;
+  width: 500px;
+  opacity: 0;
+  animation: popupCycle 3s infinite;
+  display: block;
+}
+
+.p1 { top: 5%; left: 5%; z-index: 3; animation-duration: 4.2s; animation-delay: -0.3s; }
+.p2 { top: 10%; left: 40%; z-index: 2; animation-duration: 5.1s; animation-delay: -2.1s; }
+.p3 { top: 5%; left: 20%; z-index: 6; animation-duration: 4.7s; animation-delay: -1.4s; }
+.p4 { top: 60%; left: 60%; z-index: 6; animation-duration: 6.0s; animation-delay: -3.2s; }
+.p5 { top: 35%; left: 30%; z-index: 4; animation-duration: 5.6s; animation-delay: -4.0s; }
+.p6 { top: 70%; left: 35%; z-index: 7; animation-duration: 4.9s; animation-delay: -0.9s; }
+.p7 { top: 15%; left: 75%; z-index: 8; animation-duration: 6.4s; animation-delay: -5.1s; }
+.p8 { top: 65%; left: 5%; z-index: 1; animation-duration: 5.3s; animation-delay: -1.8s; }
+.p9 { top: 45%; left: 50%; z-index: 5; animation-duration: 7.2s; animation-delay: -6.3s; }
+
+
+
+@keyframes popupCycle {
+  0%   { opacity: 0; transform: scale(0.7); }
+  20%  { opacity: 1; transform: scale(1); }
+  80%  { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.7); }
+}
+
